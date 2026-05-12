@@ -1,0 +1,10 @@
+# MySQL dumps
+*.sql.gz
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.idea/
